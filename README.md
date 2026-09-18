@@ -4,6 +4,13 @@ OnesaUCE Companion is a desktop utility for installing, updating, and managing O
 
 The goal of the app is to make OnesaUCE easier to work with for non-technical users. Instead of manually downloading large archives, comparing versions, and extracting files to the correct drive structure, the app provides a guided interface for common OnesaUCE maintenance tasks.
 
+# Important Note
+
+I'm no longer actively developing Onesauce Companion.    I released One Saucier that runs directly on the cabinet, and now I maintain that application across multiple platforms.  
+
+One Saucier Project: https://github.com/ennisj/one_saucier
+One Saucier Latest Release:  https://github.com/ennisj/one_saucier/releases/latest
+
 ## What It Does
 
 OnesaUCE Companion currently supports:
